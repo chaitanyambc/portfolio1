@@ -206,7 +206,7 @@ footer { background: #071528; color: #8796a8; font-size: 13.5px; padding: 26px 0
 .dossier:not(:has(.panel:target)) .tabbar a[href="#p1"],
 .dossier:has(#p1:target) .tabbar a[href="#p1"], .dossier:has(#p2:target) .tabbar a[href="#p2"],
 .dossier:has(#p3:target) .tabbar a[href="#p3"], .dossier:has(#p4:target) .tabbar a[href="#p4"],
-.dossier:has(#p5:target) .tabbar a[href="#p5"], .dossier:has(#p6:target) .tabbar a[href="#p6"] { color: var(--navy); border-bottom-color: var(--gold); }
+.dossier:has(#p5:target) .tabbar a[href="#p5"], .dossier:has(#p6:target) .tabbar a[href="#p6"], .dossier:has(#p7:target) .tabbar a[href="#p7"] { color: var(--navy); border-bottom-color: var(--gold); }
 .panel-intro { color: var(--muted); margin: 0 0 26px; max-width: 760px; }
 .card.compact { padding: 22px 24px; }
 .card.compact h3 { font-size: 19px; }
@@ -246,3 +246,6 @@ footer { background: #071528; color: #8796a8; font-size: 13.5px; padding: 26px 0
 .hero-side .photo img { aspect-ratio: 5 / 4; }
 .metrics .metric { padding: 18px 18px; }
 .metrics .metric strong { font-size: 28px; }
+.skill-wide { margin-bottom: 24px; border-top-color: var(--gold); }
+.skill-wide .tags { margin-top: 8px; }
+.skill-wide .tag { font-size: 13.5px; padding: 5px 12px; }
