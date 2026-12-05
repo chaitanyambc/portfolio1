@@ -52,7 +52,7 @@ a { color: var(--navy); }
 .metric span { font-size: 13px; color: #c3ccd8; line-height: 1.4; display: block; }
 
 /* Sections */
-section { padding: 88px 0; }
+section { padding: 88px 0; scroll-margin-top: 64px; }
 .alt { background: var(--paper); }
 .sec-head { max-width: 760px; margin-bottom: 48px; }
 .sec-head h2 { font-family: var(--serif); font-weight: normal; font-size: 36px; color: var(--navy); margin: 0 0 14px; line-height: 1.2; }
